@@ -1,0 +1,13 @@
+# Generated packages and build output
+/dist/
+/build/
+/out/
+*.class
+
+# Local tooling and operating-system files
+/.idea/
+/.gradle/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log

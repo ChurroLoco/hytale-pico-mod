@@ -1,0 +1,17 @@
+{
+  "Group": "ChurroLoco",
+  "Name": "Pico",
+  "Version": "0.1.0",
+  "Description": "A starter Hytale asset pack for the Pico mod.",
+  "Authors": [
+    {
+      "Name": "ChurroLoco"
+    }
+  ],
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "LoadBefore": {},
+  "DisabledByDefault": false,
+  "IncludesAssetPack": false,
+  "SubPlugins": []
+}
