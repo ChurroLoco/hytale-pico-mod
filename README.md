@@ -34,6 +34,39 @@ Remove these placeholders as you add real content.
   compiled Java plugin; it intentionally has no `Main` entry point or Java
   build setup. Code in `src` is not currently built or packaged.
 
+## Git LFS
+
+Install [Git LFS](https://git-lfs.com/) before adding assets or cloning this
+repository. For each local clone, run:
+
+```powershell
+git lfs install --local
+git lfs pull
+```
+
+The root `.gitattributes` tracks these formats through LFS anywhere in the
+repository, including uppercase file extensions:
+
+- Images/textures: PNG, JPG/JPEG, GIF, WebP, BMP, TGA, TIF/TIFF, DDS, KTX/KTX2,
+  HDR, EXR, and ICO.
+- Audio: WAV, OGG, MP3, FLAC, AIF/AIFF, Opus, and M4A.
+- Video: MP4, WebM, MOV, and AVI.
+- Fonts: TTF, OTF, WOFF, and WOFF2.
+- Source art/models: Photoshop PSD/PSB, Blender BLEND and numbered BLEND
+  backups, Blockbench BBMODEL, FBX, and GLB.
+- Asset archives: ZIP and 7Z. Generated archives under `dist` remain ignored.
+
+Blockbench `.bbmodel` projects use LFS even though their format is JSON,
+since they can embed textures. Hytale `.blockymodel` and `.blockyanim`,
+gameplay JSON, SVG, code, and documentation remain ordinary Git text files.
+
+Add and commit assets normally; Git LFS handles the content automatically.
+Commit `.gitattributes` alongside assets so other clones use the same rules.
+Use `git lfs ls-files` to inspect added assets. These rules do not migrate
+existing Git history; any later history migration should be coordinated
+with collaborators. Before packaging, use `git lfs pull` to ensure the
+working tree contains actual assets rather than LFS pointers.
+
 ## Test locally
 
 Copy the contents of `mod` into a `Pico` folder inside
